@@ -2,6 +2,7 @@ body {
     background-image: url('911401.jpg');
     color: black;
     font-family:Arial, sans-serif;
+    background-size: cover;
 }
 .presentation {
   width: 80%;
@@ -46,6 +47,10 @@ img {
 .img-skills {
   width: 60px;
   height: 60px;
+}
+.container2 {
+  display: flex;
+  justify-content: center;
 }
 .liste {
   font-size: 18px;
