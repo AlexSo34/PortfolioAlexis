@@ -1,0 +1,128 @@
+body {
+    background-image: url('911401.jpg');
+    color: black;
+    font-family:Arial, sans-serif;
+}
+.presentation {
+  width: 80%;
+  background-color: rgb(186, 228, 247);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  max-width: 900px;
+  border-radius: 20px;
+}
+h1 {
+text-align: center;
+text-decoration: underline;
+align-items: flex-start;
+margin: 5; color: black;
+font-size: 40px;
+}
+.intro {
+text-align: center;   
+font-size: 20px;
+}  
+.main-text{
+  width: 80%;
+  background-color: rgb(186, 228, 247);
+  margin-top: 50px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  max-width: 900px;
+  border-radius: 20px;
+}
+h2 {
+    font-size: 30px;
+}
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50px;
+  height: 50px;
+}
+.img-skills {
+  width: 60px;
+  height: 60px;
+}
+.liste {
+  font-size: 18px;
+  background-color: rgb(133, 181, 221);
+  max-width: 350px;
+  padding: 20px;
+  border-radius: 30px;
+  margin-top: 40px;
+}
+.container{
+  position: relative;
+  width: 100%;
+}
+.container .imgbutton{
+  width: 200px;
+  height: 100px;
+  border-radius: 50px;
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+.container .button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgb(25, 80, 182);
+  border-radius: 12px;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer; 
+}
+.button:hover {
+  transition-duration: 0.4s;
+  background-color: white;
+  color: blue;
+  box-shadow:0 8px 16px 0 rgba(0,0,0,0.6);
+}
+.button
+h1, h2, p {
+  text-align: center;
+}
+p {
+  font-size: 18px;
+}
+hr {
+  height: 2px;
+  background-color: rgb(12, 96, 145);
+  border-color: rgb(12, 96, 145);   
+}
+.container-cv {
+  position: relative;
+}
+.cvimg{
+  width: 50%;
+  height: 50%; 
+  border-radius: 5%;
+  display: block;
+}
+.zone-flou {
+position: absolute;
+top: 230px;
+left: 924px;
+width: 310px;
+height: 30px;
+background: rgba(254, 255, 255, 0.61);
+}
+
+/* FOOTER */
+footer {
+    color: rgb(0, 0, 0);
+}
+.info {
+  font-size: 14px;
+  font-style: normal;
+}
